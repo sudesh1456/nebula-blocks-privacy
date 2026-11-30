@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nebula Blocks – Slide Puzzle Game</title>
-<meta name="description" content="Drag neon blocks into their matching gates. A relaxing space puzzle with 44 levels, Endless mode and a Daily Challenge. Free, offline, no ads.">
+<meta name="description" content="Drag neon blocks into their matching gates. A relaxing space puzzle with 44 levels, Endless mode and a Daily Challenge. Free on Android, plays offline.">
 <meta name="theme-color" content="#05070f">
 <link rel="canonical" href="https://sudeha.in/nebula-blocks/">
 <link rel="icon" href="assets/favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nebula Blocks – Slide Puzzle Game">
-<meta property="og:description" content="Drag neon blocks into their matching gates. Free, offline, no ads.">
+<meta property="og:description" content="Drag neon blocks into their matching gates. Free on Android, plays offline.">
 <meta property="og:image" content="https://sudeha.in/nebula-blocks/assets/social-card.jpg">
 <meta property="og:url" content="https://sudeha.in/nebula-blocks/">
 <meta name="twitter:card" content="summary_large_image">
@@ -143,7 +143,7 @@
     <p class="lead">Drag glowing blocks across a crowded board and send each one out through the gate of its own colour. Easy to learn, and the right order takes some thinking.</p>
     <div class="stores" data-stores></div>
     <ul class="perks">
-      <li>Free</li><li>No ads</li><li>Plays offline</li><li>No account needed</li>
+      <li>Free</li><li>Light ads, none early on</li><li>Plays offline</li><li>No account needed</li>
     </ul>
   </div>
   <div class="phone">
@@ -172,7 +172,7 @@
       <div class="feature" style="--c:var(--pink)"><h3>Daily Challenge</h3><p>One new puzzle every day. Keep your streak going and collect bonus coins.</p></div>
       <div class="feature" style="--c:var(--orange)"><h3>Asteroids and shields</h3><p>Asteroids crumble as you clear blocks, and shielded gates open after enough launches.</p></div>
       <div class="feature" style="--c:var(--green)"><h3>Helpful boosters</h3><p>Undo a move, ask for a hint, blast a block with a rocket, or freeze the clock.</p></div>
-      <div class="feature" style="--c:var(--yellow)"><h3>Nothing to sign up for</h3><p>No ads, no accounts, and no personal data collected. It works without internet.</p></div>
+      <div class="feature" style="--c:var(--yellow)"><h3>Nothing to sign up for</h3><p>No account and no sign-up. It plays without internet; a few short ads help keep it free, and watching one for a bonus is always your choice.</p></div>
     </div>
   </section>
 
@@ -204,15 +204,13 @@
 <script>
   // Paste a store link here when the game goes live; an empty link shows "Coming soon".
   const STORE_LINKS = {
-    appStore: "",
-    googlePlay: ""
+    googlePlay: "https://play.google.com/store/apps/details?id=in.sudeha.nebulablocks"
   };
   const ICONS = {
     appStore: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2h10a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3zm0 2a1 1 0 0 0-1 1v12h12V5a1 1 0 0 0-1-1H7zm5 14.2a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"/></svg>',
     googlePlay: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>'
   };
   const STORES = [
-    { key: "appStore", small: "Download on the", name: "App Store", soon: "iPhone" },
     { key: "googlePlay", small: "Get it on", name: "Google Play", soon: "Android" }
   ];
   for (const box of document.querySelectorAll("[data-stores]")) {
