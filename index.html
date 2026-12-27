@@ -3,145 +3,401 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sudeha – Games</title>
-<meta name="description" content="Sudeha makes mobile games. Play Nebula Blocks and Duo, free puzzle games.">
+<title>Sudeha | AI, web, app and game development company in Jaipur</title>
+<meta name="description" content="Sudeha is an IT company in Jaipur, India. We build WhatsApp AI agents, websites for local businesses, apps and games, for our own products and for clients.">
 <meta name="facebook-domain-verification" content="jbyjw62y2bms55rlce6fg90seyoq8k" />
-<meta name="theme-color" content="#05070f">
+<meta name="theme-color" content="#f5f3ee">
 <link rel="canonical" href="https://sudeha.in/">
-<link rel="icon" href="nebula-blocks/assets/favicon.png">
+<link rel="icon" href="/nebula-blocks/assets/favicon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Sudeha – Games">
-<meta property="og:description" content="Mobile games by Sudeha. Play Nebula Blocks, a free space puzzle.">
+<meta property="og:site_name" content="Sudeha">
+<meta property="og:title" content="Sudeha | AI, web, app and game development company in Jaipur">
+<meta property="og:description" content="Sudeha is an IT company in Jaipur, India. We build WhatsApp AI agents, websites for local businesses, apps and games, for our own products and for clients.">
 <meta property="og:image" content="https://sudeha.in/nebula-blocks/assets/social-card.jpg">
 <meta property="og:url" content="https://sudeha.in/">
-<style>
-  @font-face { font-family: "Fredoka"; src: url("nebula-blocks/assets/Fredoka-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
-  @font-face { font-family: "Fredoka"; src: url("nebula-blocks/assets/Fredoka-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
-  :root { --bg-top: #1c1450; --bg-bottom: #05070f; --panel: #141b38; --panel-edge: #2a3466; --text: #f3f5ff; --muted: #a9b0d6; --cyan: #22e3ff; --cyan-deep: #0b8fae; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; min-height: 100vh; color: var(--text); font-family: "Fredoka", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    font-weight: 500; line-height: 1.55; background: var(--bg-bottom);
-  }
-  body::before {
-    content: ""; position: fixed; inset: 0; z-index: -1;
-    background:
-      radial-gradient(60vw 50vh at 15% 8%, rgba(122, 43, 217, .45), transparent 70%),
-      radial-gradient(55vw 45vh at 90% 30%, rgba(15, 163, 184, .30), transparent 70%),
-      linear-gradient(var(--bg-top), var(--bg-bottom) 70%);
-  }
-  a { color: var(--cyan); }
-  .wrap { width: min(880px, 100% - 32px); margin-inline: auto; }
-  header { padding: 64px 0 24px; text-align: center; }
-  h1 { font-size: clamp(2.6rem, 9vw, 4.2rem); font-weight: 700; margin: 0; letter-spacing: .02em; }
-  h1 span { color: var(--cyan); }
-  .lead { color: var(--muted); font-size: 1.15rem; margin: 8px 0 0; }
-  h2 { font-size: 1.4rem; font-weight: 700; margin: 44px 0 16px; }
-  .game {
-    display: grid; grid-template-columns: 120px 1fr; gap: 22px; align-items: center; padding: 22px; border-radius: 22px;
-    background: color-mix(in srgb, var(--panel) 88%, transparent); box-shadow: inset 0 0 0 2px var(--panel-edge);
-    text-decoration: none; color: inherit; transition: transform .12s, box-shadow .12s;
-  }
-  .game:hover { transform: translateY(-2px); box-shadow: inset 0 0 0 2px var(--cyan), 0 0 34px rgba(34, 227, 255, .25); }
-  .game img { width: 120px; height: 120px; border-radius: 26px; display: block; }
-  .game h3 { font-size: 1.5rem; font-weight: 700; margin: 0 0 4px; }
-  .game p { margin: 0 0 12px; color: var(--muted); }
-  .button {
-    display: inline-block; padding: 8px 18px; border-radius: 12px; font-weight: 700; color: #04202a;
-    background: linear-gradient(#5cf0ff, var(--cyan) 60%, #12b7d6); box-shadow: 0 4px 0 var(--cyan-deep);
-  }
-  ul.plain { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
-  ul.plain li { padding: 12px 16px; border-radius: 14px; background: color-mix(in srgb, var(--panel) 70%, transparent); box-shadow: inset 0 0 0 1px var(--panel-edge); }
-  footer { margin-top: 56px; padding: 26px 0 40px; text-align: center; color: var(--muted); font-size: .95rem; border-top: 1px solid var(--panel-edge); }
-  @media (max-width: 560px) { .game { grid-template-columns: 1fr; text-align: center; } .game img { margin-inline: auto; } header { padding-top: 44px; } }
-  @media (prefers-reduced-motion: reduce) { .game { transition: none; } }
-</style>
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-
-<header class="wrap">
-  <h1>Sudeha<span>.</span></h1>
-  <p class="lead">Mobile games that are free to play.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="/" aria-label="Sudeha home"><span class="brand-mark" aria-hidden="true">S</span>Sudeha</a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+      <li><a href="/#products">Products</a></li>
+      <li><a href="/#services">Services</a></li>
+      <li><a href="/games/">Games</a></li>
+      <li><a href="/#about">About</a></li>
+      <li class="nav-cta"><a class="btn btn-primary" href="/#contact">Talk to us</a></li>
+      </ul>
+      <details class="menu">
+        <summary aria-label="Open menu">Menu</summary>
+        <div class="menu-panel">
+        <a href="/#products">Products</a>
+        <a href="/#services">Services</a>
+        <a href="/games/">Games</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+        </div>
+      </details>
+    </nav>
+  </div>
 </header>
 
-<main class="wrap">
-  <h2>Games</h2>
-  <div style="display:grid;gap:16px">
-  <a class="game" href="nebula-blocks/">
-    <img src="nebula-blocks/assets/icon-256.png" width="256" height="256" alt="Nebula Blocks icon">
-    <div>
-      <h3>Nebula Blocks</h3>
-      <p>Drag glowing blocks across a crowded board and send each one out through the gate of its own colour. 44 levels, Endless mode and a Daily Challenge.</p>
-      <span class="button">See the game</span>
-    </div>
-  </a>
+<main id="main">
 
-  <a class="game" href="duo/">
-    <img src="duo/assets/icon-256.png" width="256" height="256" alt="Duo icon">
+<section class="hero">
+  <div class="wrap hero-grid">
     <div>
-      <h3>Duo</h3>
-      <p>One swipe moves two jelly blobs: Berry follows you, Mint mirrors you. 60 levels, a Daily Puzzle, Endless mode and Duo Duel for two players on one phone.</p>
-      <span class="button">See the game</span>
+      <span class="eyebrow">IT company &middot; Jaipur, India</span>
+      <h1>Software that people <em>actually use.</em></h1>
+      <p class="lede">Sudeha builds AI assistants for WhatsApp, websites for local businesses, apps for phone and desktop, and games. We run our own products, and we build for clients the same way.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Start a project <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-ghost" href="#products">See our products</a>
+      </div>
+      <div class="hero-facts">
+        <span><b>4</b> products</span>
+        <span><b>6</b> games on our site</span>
+        <span>Android, iPhone, web and desktop</span>
+      </div>
     </div>
-  </a>
-
-  <a class="game" href="squiggle-zoo/">
-    <img src="squiggle-zoo/assets/icon-256.png" width="256" height="256" alt="Squiggle Zoo icon">
-    <div>
-      <h3>Squiggle Zoo</h3>
-      <p>Trace letters and numbers to wake up squiggle critters, spell picture words and count along, with spoken help for little ones.</p>
-      <span class="button">See the game</span>
+    <div class="collage" aria-hidden="true">
+      <div class="phone p1"><img src="/nebula-blocks/assets/01-home.jpg" width="600" height="1300" alt=""></div>
+      <div class="phone p2"><img src="/duo/assets/02-game.jpg" width="600" height="1300" alt=""></div>
+      <div class="chat-card">
+          <div class="chat-top"><span class="chat-avatar" aria-hidden="true">GS</span><div><b>Glow Studio Salon</b><small>AI assistant &middot; online</small></div></div>
+          <div class="chat-body">
+            <div class="bubble out">Hi, kal shaam haircut ka slot milega?<span class="t">7:02 pm</span></div>
+            <div class="bubble in">Yes! Tomorrow we have 5:30 pm and 6:15 pm free. Which one should I book for you?<span class="t">7:02 pm</span></div>
+            <div class="bubble out">6:15 works<span class="t">7:03 pm</span></div>
+            <div class="bubble in">Booked for 6:15 pm tomorrow. See you then!<span class="t">7:03 pm</span></div>
+          </div>
+        </div>
+      <div class="site-card">
+        <div class="browser-bar"><i></i><i></i><i></i></div>
+        <div class="mini"><span class="ttl">Sharma Sweets</span><span class="bar"></span><span class="bar s"></span><span class="pill">Order on WhatsApp</span></div>
+      </div>
     </div>
-  </a>
-
-  <a class="game" href="panda-passport/">
-    <img src="panda-passport/assets/icon-256.png" width="256" height="256" alt="Panda Passport icon">
-    <div>
-      <h3>Panda Passport</h3>
-      <p>Travel with Bao the panda to the farm, the ocean, space and more, answer spoken picture questions and fill your passport with stamps.</p>
-      <span class="button">See the game</span>
-    </div>
-  </a>
-
-  <a class="game" href="tintworks/">
-    <img src="tintworks/assets/icon-256.png" width="256" height="256" alt="Tintworks icon">
-    <div>
-      <h3>Tintworks</h3>
-      <p>Drop glass blocks in paint, mix new colours, rinse, fuse and flip them through prisms, and fill six stained-glass windows.</p>
-      <span class="button">See the game</span>
-    </div>
-  </a>
-
-  <a class="game" href="starpoise/">
-    <img src="starpoise/assets/icon-256.png" width="256" height="256" alt="Starpoise icon">
-    <div>
-      <h3>Starpoise</h3>
-      <p>A puzzle about weight: place pieces on a plate that balances on a single star, clear lines and keep it level.</p>
-      <span class="button">See the game</span>
-    </div>
-  </a>
-
   </div>
+</section>
 
-  <h2 id="privacy">Privacy policies</h2>
-  <ul class="plain">
-    <li><a href="nebula-blocks/privacy/">Nebula Blocks – Privacy Policy</a></li>
-    <li><a href="duo/privacy/">Duo – Privacy Policy</a></li>
-    <li><a href="squiggle-zoo/privacy/">Squiggle Zoo – Privacy Policy</a></li>
-    <li><a href="panda-passport/privacy/">Panda Passport – Privacy Policy</a></li>
-    <li><a href="tintworks/privacy/">Tintworks – Privacy Policy</a></li>
-    <li><a href="starpoise/privacy/">Starpoise – Privacy Policy</a></li>
-    <li><a href="sharpmind/privacy-policy.html">Sharpmind – Privacy Policy</a></li>
-    <li><a href="emberdeep/privacy-policy.html">Emberdeep – Privacy Policy</a></li>
-  </ul>
+<section id="what-we-do" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>Four things, <em>done properly.</em></h2>
+    </div>
+    <ol class="do-list">
+      <li class="reveal"><span class="n">01</span><h3>AI on WhatsApp</h3><p>Assistants that answer customers, book appointments and take orders in English, Hindi or Hinglish.</p><a class="link" href="/whatsapp-ai/">WhatsApp AI <span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="reveal"><span class="n">02</span><h3>Websites for businesses</h3><p>Fast, good-looking sites for shops, salons and clinics, built from their real details and photos.</p><a class="link" href="/leadsite/">LeadSite Studio <span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="reveal"><span class="n">03</span><h3>Apps and SaaS</h3><p>Cross-platform apps and web products, from file sharing to online shops with payments.</p><a class="link" href="#products">Products <span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="reveal"><span class="n">04</span><h3>Games and learning</h3><p>Puzzle games and kids learning apps for Android and iPhone, made in Unity.</p><a class="link" href="/games/">Games <span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ol>
+  </div>
+</section>
 
-  <h2>Contact</h2>
-  <p>Questions or feedback about a game? Email <a href="mailto:support@sudeha.in">support@sudeha.in</a>.</p>
+<section id="products" style="background:#fff">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our products</span>
+      <h2>Built and run <em>by us.</em></h2>
+      <p class="lede">We design, build and run each of these ourselves, with the same care we bring to client work.</p>
+    </div>
+
+    <article class="product reveal">
+      <div class="product-copy">
+        <span class="tag">WhatsApp AI agent</span>
+        <h3 style="font-size:clamp(1.8rem,3.4vw,2.6rem)">Your front desk on WhatsApp, open 24&times;7.</h3>
+        <p class="muted">An AI assistant that answers customers on your WhatsApp number, books appointments, takes orders with payment links and captures leads. Your staff can take over any chat.</p>
+        <ul class="ticks">
+          <li>Replies in English, Hindi or Hinglish</li>
+          <li>Bookings, orders, quotes and leads in one inbox</li>
+          <li>For clinics, salons, shops, restaurants, coaching and real estate</li>
+        </ul>
+        <p class="price">From <b>&#8377;2,999</b>/month &middot; 14-day free trial</p>
+        <div class="product-actions">
+          <a class="btn btn-primary" href="https://app.sudeha.in/app/#/signup" rel="noopener">Start free trial <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="link" href="/whatsapp-ai/">How it works <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+      <div class="product-visual v-wa">
+        <div class="wa-phone" aria-hidden="true">
+          <div class="chat-top"><span class="chat-avatar" aria-hidden="true">GS</span><div><b>Glow Studio Salon</b><small>AI assistant &middot; online</small></div></div>
+          <div class="chat-body">
+            <div class="bubble out">Hi, kal shaam haircut ka slot milega?<span class="t">7:02 pm</span></div>
+            <div class="bubble in">Yes! Tomorrow we have 5:30 pm and 6:15 pm free. Which one should I book for you?<span class="t">7:02 pm</span></div>
+            <div class="bubble out">6:15 works<span class="t">7:03 pm</span></div>
+            <div class="bubble in">Booked for 6:15 pm tomorrow. See you then!<span class="t">7:03 pm</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="product flip reveal">
+      <div class="product-copy">
+        <span class="tag">LeadSite Studio</span>
+        <h3 style="font-size:clamp(1.8rem,3.4vw,2.6rem)">A real website for every local business.</h3>
+        <p class="muted">LeadSite finds local businesses that don't have a website yet, designs one from their own details, photos and reviews, and sends the owner a preview on WhatsApp. They go live on their own domain when they're happy.</p>
+        <ul class="ticks">
+          <li>Designed from the business's real photos and reviews</li>
+          <li>Preview and changes over WhatsApp, no meetings</li>
+          <li>Own domain, enquiry button and Google-ready pages</li>
+        </ul>
+        <div class="product-actions">
+          <a class="btn btn-primary" href="/leadsite/">Explore LeadSite <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+      <div class="product-visual v-site">
+        <div class="flow" aria-hidden="true">
+          <div class="flow-step"><span class="n">1</span><div><b>Find</b><span>Businesses with great reviews and no website</span></div></div>
+          <div class="flow-step"><span class="n">2</span><div><b>Design</b><span>A site built from their own details and photos</span></div></div>
+          <div class="flow-step"><span class="n">3</span><div><b>Preview on WhatsApp</b><span>The owner asks for changes in plain words</span></div></div>
+          <div class="flow-step"><span class="n">4</span><div><b>Go live</b><span>On their own domain, ready for Google</span></div></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="product reveal">
+      <div class="product-copy">
+        <span class="tag">Pipdrop</span>
+        <h3 style="font-size:clamp(1.8rem,3.4vw,2.6rem)">Send any file to any device.</h3>
+        <p class="muted">A free app for moving photos, videos, files and notes between phones and computers, nearby or far away. Works with LocalSend.</p>
+        <ul class="ticks">
+          <li>Android, iPhone, iPad, Windows, Mac and Linux</li>
+          <li>Free, and works with LocalSend apps</li>
+        </ul>
+        <div class="product-actions">
+          <a class="btn btn-primary" href="https://pipdrop-site.vercel.app" rel="noopener">Get Pipdrop <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+      <div class="product-visual v-pip">
+        <div class="devices" aria-hidden="true">
+          <div class="laptop"><div class="scr"><span class="file"><i></i>holiday-video.mp4</span><span class="bar-progress"></span><span>Sending to Pixel&hellip;</span></div></div>
+          <div class="mphone"><div class="scr"><span class="pip"></span></div></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="product flip reveal">
+      <div class="product-copy">
+        <span class="tag">Tinkerloo</span>
+        <h3 style="font-size:clamp(1.8rem,3.4vw,2.6rem)">Printable activities kids love.</h3>
+        <p class="muted">An online shop of instant-download colouring books, activity packs, crafts and learning sheets for children aged 1 to 10, for parents and teachers.</p>
+        <ul class="ticks">
+          <li>Instant download after payment</li>
+          <li>Free sample pages to try first</li>
+        </ul>
+        <div class="product-actions">
+          <a class="btn btn-primary" href="https://www.tinkerloo.shop" rel="noopener">Visit Tinkerloo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+      <div class="product-visual v-tink">
+        <div class="pages" aria-hidden="true">
+          <img src="/brain-booster/assets/p-maze.jpg" width="662" height="936" alt="" loading="lazy">
+          <img src="/brain-booster/assets/p-dots.jpg" width="662" height="936" alt="" loading="lazy">
+          <img src="/brain-booster/assets/p-pattern.jpg" width="662" height="936" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="games" class="dark">
+  <div class="wrap">
+    <div class="section-head split reveal">
+      <div style="display:grid;gap:18px">
+        <span class="eyebrow">Games</span>
+        <h2>Small games, <em>carefully made.</em></h2>
+        <p class="lede" style="color:var(--night-muted)">Puzzle games and kids learning apps for Android and iPhone. Free to play.</p>
+      </div>
+      <a class="link" href="/games/">All games <span class="arrow" aria-hidden="true">&rarr;</span></a>
+    </div>
+    <div class="games-row reveal">
+      <a class="game-tile" href="/nebula-blocks/">
+        <img src="/nebula-blocks/assets/icon-256.png" width="256" height="256" alt="" loading="lazy">
+        <b>Nebula Blocks</b>
+        <span>Space puzzle. Slide glowing blocks out through gates of their own colour.</span>
+      </a>
+      <a class="game-tile" href="/duo/">
+        <img src="/duo/assets/icon-256.png" width="256" height="256" alt="" loading="lazy">
+        <b>Duo</b>
+        <span>One swipe, two jelly blobs: one follows you, one mirrors you.</span>
+      </a>
+      <a class="game-tile" href="/squiggle-zoo/">
+        <img src="/squiggle-zoo/assets/icon-256.png" width="256" height="256" alt="" loading="lazy">
+        <b>Squiggle Zoo</b>
+        <span>Trace letters and numbers, with spoken help for little ones.</span>
+      </a>
+      <a class="game-tile" href="/panda-passport/">
+        <img src="/panda-passport/assets/icon-256.png" width="256" height="256" alt="" loading="lazy">
+        <b>Panda Passport</b>
+        <span>Travel with Bao the panda and collect passport stamps.</span>
+      </a>
+      <a class="game-tile" href="/tintworks/">
+        <img src="/tintworks/assets/icon-256.png" width="256" height="256" alt="" loading="lazy">
+        <b>Tintworks</b>
+        <span>Mix paint, fuse glass and fill stained-glass windows.</span>
+      </a>
+      <a class="game-tile" href="/starpoise/">
+        <img src="/starpoise/assets/icon-256.png" width="256" height="256" alt="" loading="lazy">
+        <b>Starpoise</b>
+        <span>A balance puzzle on a plate that rests on a single star.</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Services</span>
+      <h2>Need something built? <em>We can help.</em></h2>
+      <p class="lede">The skills behind our products are available for your business, from a single landing page to a full product.</p>
+    </div>
+    <div class="services">
+      <div class="service reveal"><h3>WhatsApp and AI automation</h3><p>AI assistants, chat flows, lead capture and booking on the WhatsApp Business Platform, connected to your tools.</p><div class="stack"><span>WhatsApp Cloud API</span><span>LLMs</span><span>Webhooks</span></div></div>
+      <div class="service reveal"><h3>Websites and web apps</h3><p>Business websites, online shops, dashboards and SaaS products that load fast and rank well.</p><div class="stack"><span>Next.js</span><span>React</span><span>Node.js</span><span>Razorpay</span></div></div>
+      <div class="service reveal"><h3>Mobile and desktop apps</h3><p>Apps for Android, iPhone, Windows, Mac and Linux from one codebase, through to store release.</p><div class="stack"><span>Flutter</span><span>Swift</span><span>Play and App Store</span></div></div>
+      <div class="service reveal"><h3>Games and learning apps</h3><p>Casual and educational games with polished feel, levels, ads or purchases, and store listings.</p><div class="stack"><span>Unity</span><span>C#</span><span>AdMob</span></div></div>
+      <div class="service reveal"><h3>Backends and APIs</h3><p>Reliable APIs, job queues, payments and integrations, deployed and monitored in the cloud.</p><div class="stack"><span>TypeScript</span><span>.NET</span><span>PostgreSQL</span></div></div>
+      <div class="service reveal"><h3>Product consulting</h3><p>Turn an idea into a scoped first version: what to build first, what it costs and how to launch it.</p><div class="stack"><span>Scoping</span><span>Prototypes</span><span>Launch</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">How we work</span>
+      <h2>Clear steps, <em>no surprises.</em></h2>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><b>Talk</b><p>A short call or email about what you need and who it's for.</p></li>
+      <li class="reveal"><b>Plan and price</b><p>A written scope with price and timeline, agreed before any work starts.</p></li>
+      <li class="reveal"><b>Build in the open</b><p>Working previews every week, so you see progress and can change course early.</p></li>
+      <li class="reveal"><b>Launch and support</b><p>We put it live, hand over everything, and stay on for fixes and updates.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about" style="background:#fff">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <span class="eyebrow">About Sudeha</span>
+      <h2 style="margin:18px 0 24px">Product makers who <em>also build for you.</em></h2>
+    </div>
+    <div class="reveal">
+      <p class="lede">Sudeha is an independent software company based in Jaipur, India. We design, build and run our own products: an AI assistant for WhatsApp, a website studio for local businesses, a file sharing app, a printables shop and a growing family of games.</p>
+      <p class="lede">Running real products every day is what makes our client work better. We know what it takes to ship, support and grow software, not just write it.</p>
+      <div class="facts" style="margin-top:32px">
+        <div><b>Jaipur, India</b><span>Working over email, calls and WhatsApp</span></div>
+        <div><b>End to end</b><span>Design, development, launch and support</span></div>
+        <div><b>Web and mobile</b><span>Android, iPhone, web and desktop</span></div>
+        <div><b>AI first</b><span>Practical AI where it saves real time</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <div style="display:grid;gap:18px">
+        <span class="eyebrow" style="color:var(--night-muted)">Contact</span>
+        <h2>Have a project in mind? <em>Let's talk.</em></h2>
+        <p class="lede" style="color:var(--night-muted)">Tell us what you want to build, and we'll get back to you with next steps.</p>
+      </div>
+      <div class="contact-lines">
+        <a class="big" href="mailto:support@sudeha.in?subject=Project%20enquiry">support@sudeha.in</a>
+        <span class="muted">For projects, product questions and game support.</span>
+        <a class="btn btn-light" href="mailto:support@sudeha.in?subject=Project%20enquiry" style="justify-self:start">Email us <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin-bottom:24px">
+      <span class="eyebrow">Privacy policies</span>
+      <h2 style="font-size:clamp(1.6rem,3vw,2.2rem)">Game privacy policies</h2>
+    </div>
+    <ul class="policies">
+      <li><a href="/nebula-blocks/privacy/"><span>Nebula Blocks &ndash; Privacy Policy</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/duo/privacy/"><span>Duo &ndash; Privacy Policy</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/squiggle-zoo/privacy/"><span>Squiggle Zoo &ndash; Privacy Policy</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/panda-passport/privacy/"><span>Panda Passport &ndash; Privacy Policy</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/tintworks/privacy/"><span>Tintworks &ndash; Privacy Policy</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/starpoise/privacy/"><span>Starpoise &ndash; Privacy Policy</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/sharpmind/privacy-policy.html"><span>Sharpmind &ndash; Privacy Policy</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/emberdeep/privacy-policy.html"><span>Emberdeep &ndash; Privacy Policy</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+  </div>
+</section>
+
 </main>
-
-<footer>
-  <div class="wrap">Sudeha · Jaipur, India</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">S</span>Sudeha</a>
+        <p style="margin-top:16px;max-width:30ch">An IT company in Jaipur, India. AI tools, websites, apps and games.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="/whatsapp-ai/">WhatsApp AI agent</a></li>
+          <li><a href="/leadsite/">LeadSite Studio</a></li>
+          <li><a href="https://pipdrop-site.vercel.app" rel="noopener">Pipdrop</a></li>
+          <li><a href="https://www.tinkerloo.shop" rel="noopener">Tinkerloo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Games</h4>
+        <ul>
+          <li><a href="/nebula-blocks/">Nebula Blocks</a></li>
+          <li><a href="/duo/">Duo</a></li>
+          <li><a href="/games/">All games</a></li>
+          <li><a href="/#privacy">Privacy policies</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/#services">Services</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a href="mailto:support@sudeha.in">support@sudeha.in</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Sudeha &middot; Jaipur, India</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </div>
 </footer>
-
+<script>
+(function () {
+  var h = document.querySelector(".site-header");
+  function onScroll() { h.classList.toggle("scrolled", window.scrollY > 8); }
+  onScroll(); window.addEventListener("scroll", onScroll, { passive: true });
+  var els = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) { els.forEach(function (e) { e.classList.add("in"); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  els.forEach(function (e) { io.observe(e); });
+  document.querySelectorAll(".menu-panel a").forEach(function (a) {
+    a.addEventListener("click", function () { a.closest("details").removeAttribute("open"); });
+  });
+})();
+</script>
 </body>
 </html>
